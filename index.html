@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Me perdonas?😭</title>
+
+<style>
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: Arial, sans-serif;
+        background-color: #ffe6e6;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 3rem;
+        margin-bottom: 40px;
+    }
+
+    .botones {
+        display: flex;
+        gap: 20px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    #si {
+        background-color: #4CAF50;
+        color: white;
+    }
+
+    #no {
+        background-color: #f44336;
+        color: white;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>¿Me perdonas?</h1>
+
+<div class="botones">
+    <button id="si">SI</button>
+    <button id="no">NO</button>
+</div>
+
+<script>
+    let tamaño = 20; // tamaño inicial del texto del botón SI
+
+    const botonSi = document.getElementById("si");
+    const botonNo = document.getElementById("no");
+
+    botonNo.addEventListener("click", () => {
+        tamaño += 10; // aumenta sin límite
+        botonSi.style.fontSize = tamaño + "px";
+        botonSi.style.padding = (tamaño / 2) + "px " + tamaño + "px";
+    });
+
+    botonSi.addEventListener("click", () => {
+        alert("Sabía que dirías que sí 😎❤️");
+    });
+</script>
+
+</body>
+</html>
